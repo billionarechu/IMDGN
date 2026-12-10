@@ -1,6 +1,6 @@
 # IMDGN
 
-Official release layout for **IMDGN: Intra- and Inter-Mamba-based Multi-Domain Generalization Network**.
+Official code for [Intra- and inter-Mamba for multi-domain hyperspectral image generalization](https://doi.org/10.1007/s44267-026-00134-0), published in *Visual Intelligence*, volume 4, article 31 (2026).
 
 This release is a name/path-only cleanup of the original research code. Data preprocessing and output formats, dataset sampling, network forward propagation, `mamba_ssm` `selective_scan_fn`, losses, optimizer, train/eval states, PDA, checkpoints, evaluation aggregation, and parameter settings are unchanged.
 
