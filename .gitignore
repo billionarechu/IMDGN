@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.env
+
+data/raw/**/*.mat
+data/IMDGN_*/**/*.npy
+checkpoints/**/*.pth
+logs/*
+!logs/.gitkeep
+
